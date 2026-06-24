@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аналитика моих видео | IfBest Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo-container">
+            <span class="logo-text">IfBest</span>
+        </div>
+    </div>
+
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h1>Аналитика моих видео</h1>
+
+            <select id="videoSelect" class="hidden">
+                <option value="">Загрузка списка видео...</option>
+            </select>
+            <div id="skeletonSelect" class="skeleton skeleton-select"></div>
+        </div>
+
+        <div id="loadingContainer">
+            <div class="metrics-grid">
+                <div class="card">
+                    <div class="skeleton skeleton-title"></div>
+                    <div class="skeleton skeleton-value"></div>
+                </div>
+                <div class="card">
+                    <div class="skeleton skeleton-title"></div>
+                    <div class="skeleton skeleton-value"></div>
+                </div>
+            </div>
+            <div class="chart-card">
+                <div class="skeleton skeleton-chart-title"></div>
+                <div class="skeleton-chart-grid">
+                    <div class="skeleton skeleton-bar" style="height: 40%"></div>
+                    <div class="skeleton skeleton-bar" style="height: 75%"></div>
+                    <div class="skeleton skeleton-bar" style="height: 55%"></div>
+                    <div class="skeleton skeleton-bar" style="height: 90%"></div>
+                    <div class="skeleton skeleton-bar" style="height: 70%"></div>
+                    <div class="skeleton skeleton-bar" style="height: 50%"></div>
+                    <div class="skeleton skeleton-bar" style="height: 65%"></div>
+                </div>
+                <div class="skeleton-chart-labels">
+                    <div class="skeleton skeleton-label"></div>
+                    <div class="skeleton skeleton-label"></div>
+                    <div class="skeleton skeleton-label"></div>
+                    <div class="skeleton skeleton-label"></div>
+                    <div class="skeleton skeleton-label"></div>
+                    <div class="skeleton skeleton-label"></div>
+                    <div class="skeleton skeleton-label"></div>
+                </div>
+            </div>
+        </div>
+
+        <main id="dashboardContent" class="hidden">
+            <div class="metrics-grid">
+                <div class="card">
+                    <span class="card-title">Просмотры</span>
+                    <div id="totalViews" class="metric-value">0</div>
+                </div>
+                <div class="card">
+                    <span class="card-title">Лайки</span>
+                    <div id="totalLikes" class="metric-value">0</div>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h2 class="chart-title">Просмотры по дням</h2>
+                <div class="chart-container">
+                    <canvas id="viewsChart"></canvas>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/static/app.js"></script>
+</body>
+</html>

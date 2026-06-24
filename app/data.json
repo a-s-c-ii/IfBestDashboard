@@ -1,0 +1,36 @@
+{
+  "videos": [
+    {"id": 1, "title": "Видео тест1"},
+    {"id": 2, "title": "Видео тест2"},
+    {"id": 3, "title": "Видео тест3"},
+    {"id": 4, "title": "Видео тест4"},
+    {"id": 5, "title": "Видео тест5"}
+  ],
+  "statistics": {
+    "1": {
+      "views_total": 142,
+      "likes_total": 15,
+      "views_by_day": [12, 18, 15, 22, 30, 25, 20]
+    },
+    "2": {
+      "views_total": 85,
+      "likes_total": 7,
+      "views_by_day": [5, 8, 12, 10, 15, 20, 15]
+    },
+    "3": {
+      "views_total": 290,
+      "likes_total": 42,
+      "views_by_day": [35, 40, 48, 42, 50, 38, 37]
+    },
+    "4": {
+      "views_total": 845300,
+      "likes_total": 92100,
+      "views_by_day": [95000, 120000, 105000, 140000, 165000, 130000, 90300]
+    },
+    "5": {
+      "views_total": 2,
+      "likes_total": 0,
+      "views_by_day": [0, 0, 1, 0, 0, 1, 0]
+    }
+  }
+}
