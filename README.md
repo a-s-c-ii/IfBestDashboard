@@ -52,3 +52,5 @@ templates/
 | --------- | ---------------------------- | ------------------------------------------------------------------------------------ |
 | **GET**   | `/api/videos`                | Получение списка всех доступных видео автора (`id`, `title`)                         |
 | **GET**   | `/api/statistics/{video_id}` | Получение детальной статистики ролика (`views_total`, `likes_total`, `views_by_day`) |
+
+##    **Макет интерфейса:** [Figma Project]([ССЫЛКА_НА_ВАШУ_ФИГМУ](https://www.figma.com/design/GW9VvtvsuF1jcqPA6xMMDd/ifbest?m=auto&t=roQuX5wIUMfnMyoF-6))
