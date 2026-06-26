@@ -8,6 +8,7 @@ const skeletonSelect = document.getElementById('skeletonSelect');
 const dashboardContent = document.getElementById('dashboardContent');
 
 
+
 let myChart = null;
 
 function getLast7DaysLabels() {
